@@ -2,23 +2,21 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
-const NAV_LINKS = [
-  { label: "About", href: "/about" },
-  { label: "Works", href: "/works" },
-  { label: "Contact", href: "/contact" },
-];
+import { NAV_LINKS } from "@/data/nav-links";
+import MobileMenu from "./MobileMenu";
+import Image from "next/image";
+import Logomarca from "@/public/logomarca-caiofeitosa.png";
 
 export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex items-center justify-between px-6 py-4">
+    <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-[1440px] mx-auto">
       <Link href="/" className="font-heading text-3xl font-bold text-primary">
-        LOGO
+        <Image alt="logomarca" src={Logomarca} width={40} height={50} />
       </Link>
 
-      <nav aria-label="Principal">
+      <nav aria-label="Principal" className="hidden md:block">
         <ul className="flex items-center gap-8">
           {NAV_LINKS.map(({ label, href }) => {
             const isActive =
@@ -33,6 +31,7 @@ export default function Header() {
                   className={`
     relative inline-flex flex-col items-center text-base
     transition-[transform,font-weight,opacity] duration-300
+    font-heading
 
     before:invisible before:h-0 before:overflow-hidden
     before:font-bold before:content-[attr(data-label)]
@@ -54,6 +53,7 @@ export default function Header() {
           })}
         </ul>
       </nav>
+      <MobileMenu />
     </header>
   );
 }

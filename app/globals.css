@@ -41,3 +41,7 @@
     font-family: var(--font-heading);
   }
 }
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
