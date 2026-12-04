@@ -11,7 +11,7 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-[1440px] mx-auto">
+    <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-360 mx-auto absolute top-0">
       <Link href="/" className="font-heading text-3xl font-bold text-primary">
         <Image alt="logomarca" src={Logomarca} width={40} height={50} />
       </Link>
