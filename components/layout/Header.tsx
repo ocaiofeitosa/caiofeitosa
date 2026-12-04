@@ -5,15 +5,21 @@ import { usePathname } from "next/navigation";
 import { NAV_LINKS } from "@/data/nav-links";
 import MobileMenu from "./MobileMenu";
 import Image from "next/image";
-import Logomarca from "@/public/logomarca-caiofeitosa.png";
+import Logomarca from "@/public/logo-cf-espiral.svg";
 
 export default function Header() {
   const pathname = usePathname();
 
   return (
     <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-360 mx-auto absolute top-0">
-      <Link href="/" className="font-heading text-3xl font-bold text-primary">
-        <Image alt="logomarca" src={Logomarca} width={40} height={50} />
+      <Link href="/" aria-label="Caio Feitosa - página inicial">
+        <Image
+          alt="Caio Feitosa"
+          src={Logomarca}
+          width={80}
+          height={80}
+          priority
+        />
       </Link>
 
       <nav aria-label="Principal" className="hidden md:block">

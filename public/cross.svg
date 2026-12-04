@@ -1,0 +1,9 @@
+<svg id="header__cross" viewBox="0 0 123.49 127.88" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304" height="314"><defs><style>.cross-line1,
+.cross-line2 {
+fill: none;
+stroke: #000;
+stroke-miterlimit: 10;
+stroke-width: 15px;
+stroke-dasharray: 200;
+stroke-dashoffset: 200;
+}</style></defs><line class="cross-line1" x1="118.08" y1="5.19" x2="5.41" y2="122.69" style="stroke-dashoffset: 0px;" stroke="#000000" fill="none" stroke-width="15px"></line><line class="cross-line2" x1="5.41" y1="5.19" x2="118.08" y2="122.69" style="stroke-dashoffset: 0px;" stroke="#000000" fill="none" stroke-width="15px"></line></svg>
