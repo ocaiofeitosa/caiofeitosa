@@ -11,7 +11,7 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-360 mx-auto absolute top-0">
+    <header className="flex items-center justify-between px-4 sm:px-6 lg:px-8 py-5 w-full max-w-360 mx-auto absolute top-0 left-0 right-0">
       <Link href="/" aria-label="Caio Feitosa - página inicial">
         <Image
           alt="Caio Feitosa"
