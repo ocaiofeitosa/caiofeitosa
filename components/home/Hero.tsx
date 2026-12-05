@@ -39,7 +39,7 @@ export default function Hero() {
     <main className="w-full mx-auto bg-[#f8f8f8] grid items-center justify-center py-40 sm:py-40 lg:h-dvh lg:py-10 min-h-dvh">
       <section className="w-full max-w-6xl relative px-5 gap-y-4 sm:gap-y-6 lg:gap-y-0 place-items-center justify-items-center grid grid-cols-1 lg:grid-cols-2 mx-auto">
         <div className="w-70 h-70 sm:w-[320px] sm:h-80 md:w-95 md:h-95 lg:w-112.5 lg:h-112.5 bg-white absolute top-30 lg:top-0 left-0 right-0 bottom-0 mx-auto z-0 rounded-full"></div>
-        <div className="gap-5 sm:gap-2 grid z-10 w-full max-w-[420px] md:max-w-[520px] lg:max-w-none">
+        <div className="gap-5 sm:gap-2 grid z-10 w-full max-w-105 md:max-w-130">
           <h1 className="font-heading font-bold text-[34px] sm:text-[38px] md:text-[44px] lg:text-[50px] text-black leading-[1.08] sm:leading-snug">
             creative designer & software developer.
           </h1>

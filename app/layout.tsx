@@ -12,11 +12,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${roboto.variable} ${visuelt.variable} h-full antialiased`}
+      className={`${roboto.variable} ${visuelt.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">
         <Header />
-        {children}</body>
+        {children}
+      </body>
     </html>
   );
 }
